@@ -1,0 +1,570 @@
+{
+ "totals": {
+  "campaigns": 675,
+  "views": 15999576,
+  "clicks": 5770868,
+  "orders": 209708,
+  "cost": 4684835.8,
+  "worth": 16689221.5,
+  "ctr": 36.07,
+  "cpc": 0.812,
+  "cpa": 22.34,
+  "click_to_order": 3.63,
+  "roas": 3.562
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "days": 7,
+   "views": 3967062,
+   "clicks": 1382801,
+   "orders": 51879,
+   "cost": 1095293.7,
+   "worth": 3888742.8,
+   "ctr": 34.86,
+   "cpc": 0.792,
+   "cpa": 21.11,
+   "click_to_order": 3.75,
+   "roas": 3.55
+  },
+  {
+   "week": 2,
+   "days": 7,
+   "views": 3809073,
+   "clicks": 1359605,
+   "orders": 50058,
+   "cost": 1034253.4,
+   "worth": 3770849.5,
+   "ctr": 35.69,
+   "cpc": 0.761,
+   "cpa": 20.66,
+   "click_to_order": 3.68,
+   "roas": 3.646
+  },
+  {
+   "week": 3,
+   "days": 7,
+   "views": 3629656,
+   "clicks": 1342176,
+   "orders": 49202,
+   "cost": 1142788.3,
+   "worth": 3958092.0,
+   "ctr": 36.98,
+   "cpc": 0.851,
+   "cpa": 23.23,
+   "click_to_order": 3.67,
+   "roas": 3.464
+  },
+  {
+   "week": 4,
+   "days": 7,
+   "views": 3640583,
+   "clicks": 1332616,
+   "orders": 46021,
+   "cost": 1113022.2,
+   "worth": 3991921.3,
+   "ctr": 36.6,
+   "cpc": 0.835,
+   "cpa": 24.19,
+   "click_to_order": 3.45,
+   "roas": 3.587
+  },
+  {
+   "week": 5,
+   "days": 2,
+   "views": 953202,
+   "clicks": 353670,
+   "orders": 12548,
+   "cost": 299478.2,
+   "worth": 1079615.9,
+   "ctr": 37.1,
+   "cpc": 0.847,
+   "cpa": 23.87,
+   "click_to_order": 3.55,
+   "roas": 3.605
+  }
+ ],
+ "repetition": [
+  {
+   "nth": 1,
+   "views": 7640658,
+   "clicks": 2567473,
+   "orders": 88077,
+   "cost": 1185795.9,
+   "worth": 6872398.2,
+   "ctr": 33.6,
+   "cpc": 0.462,
+   "cpa": 13.46,
+   "click_to_order": 3.43,
+   "roas": 5.796
+  },
+  {
+   "nth": 2,
+   "views": 2837398,
+   "clicks": 963084,
+   "orders": 35171,
+   "cost": 837691.3,
+   "worth": 2866157.8,
+   "ctr": 33.94,
+   "cpc": 0.87,
+   "cpa": 23.82,
+   "click_to_order": 3.65,
+   "roas": 3.421
+  },
+  {
+   "nth": 3,
+   "views": 1523095,
+   "clicks": 538351,
+   "orders": 20722,
+   "cost": 540677.6,
+   "worth": 1719413.5,
+   "ctr": 35.35,
+   "cpc": 1.004,
+   "cpa": 26.09,
+   "click_to_order": 3.85,
+   "roas": 3.18
+  },
+  {
+   "nth": 4,
+   "views": 954593,
+   "clicks": 351791,
+   "orders": 13691,
+   "cost": 378864.7,
+   "worth": 1143245.4,
+   "ctr": 36.85,
+   "cpc": 1.077,
+   "cpa": 27.67,
+   "click_to_order": 3.89,
+   "roas": 3.018
+  },
+  {
+   "nth": 5,
+   "views": 650810,
+   "clicks": 247813,
+   "orders": 9695,
+   "cost": 278863.2,
+   "worth": 806612.5,
+   "ctr": 38.08,
+   "cpc": 1.125,
+   "cpa": 28.76,
+   "click_to_order": 3.91,
+   "roas": 2.893
+  },
+  {
+   "nth": 6,
+   "views": 467843,
+   "clicks": 184074,
+   "orders": 7075,
+   "cost": 215684.0,
+   "worth": 577106.9,
+   "ctr": 39.35,
+   "cpc": 1.172,
+   "cpa": 30.49,
+   "click_to_order": 3.84,
+   "roas": 2.676
+  },
+  {
+   "nth": 7,
+   "views": 348783,
+   "clicks": 140962,
+   "orders": 5518,
+   "cost": 169130.4,
+   "worth": 451980.8,
+   "ctr": 40.42,
+   "cpc": 1.2,
+   "cpa": 30.65,
+   "click_to_order": 3.91,
+   "roas": 2.672
+  },
+  {
+   "nth": 8,
+   "views": 267040,
+   "clicks": 111594,
+   "orders": 4353,
+   "cost": 137172.1,
+   "worth": 346004.2,
+   "ctr": 41.79,
+   "cpc": 1.229,
+   "cpa": 31.51,
+   "click_to_order": 3.9,
+   "roas": 2.522
+  },
+  {
+   "nth": 9,
+   "views": 208674,
+   "clicks": 89524,
+   "orders": 3562,
+   "cost": 113207.6,
+   "worth": 288749.6,
+   "ctr": 42.9,
+   "cpc": 1.265,
+   "cpa": 31.78,
+   "click_to_order": 3.98,
+   "roas": 2.551
+  },
+  {
+   "nth": 10,
+   "views": 166231,
+   "clicks": 73017,
+   "orders": 2984,
+   "cost": 95142.4,
+   "worth": 244399.3,
+   "ctr": 43.93,
+   "cpc": 1.303,
+   "cpa": 31.88,
+   "click_to_order": 4.09,
+   "roas": 2.569
+  },
+  {
+   "nth": 11,
+   "views": 134378,
+   "clicks": 60874,
+   "orders": 2361,
+   "cost": 79452.0,
+   "worth": 184998.4,
+   "ctr": 45.3,
+   "cpc": 1.305,
+   "cpa": 33.65,
+   "click_to_order": 3.88,
+   "roas": 2.328
+  },
+  {
+   "nth": 12,
+   "views": 800073,
+   "clicks": 442311,
+   "orders": 16499,
+   "cost": 653154.5,
+   "worth": 1188155.0,
+   "ctr": 55.28,
+   "cpc": 1.477,
+   "cpa": 39.59,
+   "click_to_order": 3.73,
+   "roas": 1.819
+  }
+ ],
+ "caps": [
+  {
+   "cap": 1,
+   "spend_share": 74.7,
+   "order_share": 58.0,
+   "worth_share": 58.8,
+   "roas_beyond": 2.81
+  },
+  {
+   "cap": 2,
+   "spend_share": 56.8,
+   "order_share": 41.2,
+   "worth_share": 41.6,
+   "roas_beyond": 2.61
+  },
+  {
+   "cap": 3,
+   "spend_share": 45.3,
+   "order_share": 31.3,
+   "worth_share": 31.3,
+   "roas_beyond": 2.47
+  },
+  {
+   "cap": 4,
+   "spend_share": 37.2,
+   "order_share": 24.8,
+   "worth_share": 24.5,
+   "roas_beyond": 2.35
+  },
+  {
+   "cap": 5,
+   "spend_share": 31.2,
+   "order_share": 20.2,
+   "worth_share": 19.7,
+   "roas_beyond": 2.24
+  },
+  {
+   "cap": 6,
+   "spend_share": 26.6,
+   "order_share": 16.8,
+   "worth_share": 16.2,
+   "roas_beyond": 2.17
+  },
+  {
+   "cap": 7,
+   "spend_share": 23.0,
+   "order_share": 14.2,
+   "worth_share": 13.5,
+   "roas_beyond": 2.09
+  },
+  {
+   "cap": 8,
+   "spend_share": 20.1,
+   "order_share": 12.1,
+   "worth_share": 11.4,
+   "roas_beyond": 2.03
+  },
+  {
+   "cap": 9,
+   "spend_share": 17.7,
+   "order_share": 10.4,
+   "worth_share": 9.7,
+   "roas_beyond": 1.95
+  },
+  {
+   "cap": 10,
+   "spend_share": 15.6,
+   "order_share": 9.0,
+   "worth_share": 8.2,
+   "roas_beyond": 1.87
+  },
+  {
+   "cap": 11,
+   "spend_share": 13.9,
+   "order_share": 7.9,
+   "worth_share": 7.1,
+   "roas_beyond": 1.82
+  },
+  {
+   "cap": 12,
+   "spend_share": 12.5,
+   "order_share": 6.9,
+   "worth_share": 6.1,
+   "roas_beyond": 1.75
+  }
+ ],
+ "early": [
+  {
+   "days": 1,
+   "campaigns": 662,
+   "flagged": 165,
+   "right_share": 60.6
+  },
+  {
+   "days": 2,
+   "campaigns": 668,
+   "flagged": 134,
+   "right_share": 67.9
+  },
+  {
+   "days": 3,
+   "campaigns": 668,
+   "flagged": 134,
+   "right_share": 71.6
+  },
+  {
+   "days": 5,
+   "campaigns": 668,
+   "flagged": 134,
+   "right_share": 79.1
+  },
+  {
+   "days": 7,
+   "campaigns": 672,
+   "flagged": 135,
+   "right_share": 83.0
+  },
+  {
+   "days": 10,
+   "campaigns": 673,
+   "flagged": 135,
+   "right_share": 83.7
+  },
+  {
+   "days": 15,
+   "campaigns": 673,
+   "flagged": 135,
+   "right_share": 85.9
+  }
+ ],
+ "groups": [
+  {
+   "group": 1,
+   "campaigns": 135,
+   "spend_share": 27.5,
+   "before": 1.51,
+   "after": 1.96
+  },
+  {
+   "group": 2,
+   "campaigns": 135,
+   "spend_share": 23.0,
+   "before": 2.87,
+   "after": 2.87
+  },
+  {
+   "group": 3,
+   "campaigns": 135,
+   "spend_share": 24.0,
+   "before": 3.94,
+   "after": 3.63
+  },
+  {
+   "group": 4,
+   "campaigns": 134,
+   "spend_share": 17.9,
+   "before": 5.39,
+   "after": 4.67
+  },
+  {
+   "group": 5,
+   "campaigns": 134,
+   "spend_share": 7.6,
+   "before": 8.18,
+   "after": 6.75
+  }
+ ],
+ "move": {
+  "moved_share": 7.2,
+  "strong_grow": 25.4,
+  "promised": 9.8,
+  "delivered": 6.7,
+  "low": 4.2,
+  "high": 10.1
+ },
+ "cap_test": {
+  "cap": 4,
+  "people": 650810,
+  "buyers": 63975,
+  "buy_share": 9.83,
+  "drop": 0.05,
+  "per_arm": 56308
+ },
+ "timing": [
+  {
+   "size": "big",
+   "day": 1,
+   "groups": 10,
+   "gain": 14.1,
+   "possible": 17.3,
+   "margin": 3.7,
+   "over_day_1": 0.0,
+   "over_day_1_margin": 0.0
+  },
+  {
+   "size": "big",
+   "day": 3,
+   "groups": 10,
+   "gain": 13.9,
+   "possible": 16.3,
+   "margin": 3.0,
+   "over_day_1": -0.3,
+   "over_day_1_margin": 1.2
+  },
+  {
+   "size": "big",
+   "day": 5,
+   "groups": 10,
+   "gain": 13.9,
+   "possible": 15.1,
+   "margin": 2.8,
+   "over_day_1": -0.3,
+   "over_day_1_margin": 1.9
+  },
+  {
+   "size": "big",
+   "day": 7,
+   "groups": 10,
+   "gain": 12.7,
+   "possible": 13.7,
+   "margin": 2.5,
+   "over_day_1": -1.5,
+   "over_day_1_margin": 2.1
+  },
+  {
+   "size": "big",
+   "day": 10,
+   "groups": 10,
+   "gain": 9.4,
+   "possible": 12.1,
+   "margin": 2.3,
+   "over_day_1": -4.8,
+   "over_day_1_margin": 3.9
+  },
+  {
+   "size": "big",
+   "day": 15,
+   "groups": 10,
+   "gain": 8.2,
+   "possible": 9.3,
+   "margin": 2.0,
+   "over_day_1": -6.0,
+   "over_day_1_margin": 2.6
+  },
+  {
+   "size": "big",
+   "day": 20,
+   "groups": 10,
+   "gain": 5.1,
+   "possible": 6.2,
+   "margin": 1.5,
+   "over_day_1": -9.1,
+   "over_day_1_margin": 2.6
+  },
+  {
+   "size": "small",
+   "day": 1,
+   "groups": 20,
+   "gain": 6.3,
+   "possible": 17.0,
+   "margin": 4.1,
+   "over_day_1": 0.0,
+   "over_day_1_margin": 0.0
+  },
+  {
+   "size": "small",
+   "day": 3,
+   "groups": 20,
+   "gain": 8.4,
+   "possible": 15.8,
+   "margin": 3.1,
+   "over_day_1": 2.1,
+   "over_day_1_margin": 4.6
+  },
+  {
+   "size": "small",
+   "day": 5,
+   "groups": 20,
+   "gain": 9.4,
+   "possible": 14.8,
+   "margin": 2.3,
+   "over_day_1": 3.1,
+   "over_day_1_margin": 3.8
+  },
+  {
+   "size": "small",
+   "day": 7,
+   "groups": 20,
+   "gain": 8.9,
+   "possible": 13.5,
+   "margin": 2.5,
+   "over_day_1": 2.6,
+   "over_day_1_margin": 3.6
+  },
+  {
+   "size": "small",
+   "day": 10,
+   "groups": 20,
+   "gain": 7.4,
+   "possible": 12.2,
+   "margin": 2.3,
+   "over_day_1": 1.1,
+   "over_day_1_margin": 3.3
+  },
+  {
+   "size": "small",
+   "day": 15,
+   "groups": 20,
+   "gain": 4.8,
+   "possible": 9.6,
+   "margin": 1.9,
+   "over_day_1": -1.5,
+   "over_day_1_margin": 3.7
+  },
+  {
+   "size": "small",
+   "day": 20,
+   "groups": 20,
+   "gain": 3.8,
+   "possible": 6.7,
+   "margin": 1.5,
+   "over_day_1": -2.5,
+   "over_day_1_margin": 3.9
+  }
+ ]
+}
