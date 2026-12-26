@@ -1,5 +1,7 @@
 # Ad budget greenhouse
 
+> **How soon can you tell which ads work?** For big campaigns, on day one. Moving the budget then added 14.1% to the month.
+
 [![tests](https://github.com/harshpaswanpro/ad-budget-greenhouse/actions/workflows/ci.yml/badge.svg)](https://github.com/harshpaswanpro/ad-budget-greenhouse/actions/workflows/ci.yml)
 
 Which ads waste money, how soon can you tell, and what happens if you move the budget? This project answers that with **16 million real ad views from 675 campaigns**, then checks each answer on days it had not used.
@@ -82,3 +84,5 @@ An order counts once, for the last click before it. Day 31 is incomplete and lef
 Eustache Diemert, Julien Meynet, Pierre Galland and Damien Lefortier, [*Attribution Modeling Increases Efficiency of Bidding in Display Advertising*](https://arxiv.org/abs/1707.06409), AdKDD & TargetAd 2017. Data: [Criteo Attribution Modeling for Bidding Dataset](https://huggingface.co/datasets/criteo/criteo-attribution-dataset), CC BY-NC-SA 4.0. The log itself is [not stored here](data/README.md). The reports, charts and page data are summaries of it and carry the same licence.
 
 The code is under the MIT License. This is a personal practice project, not connected to Criteo or any advertiser.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
